@@ -1,0 +1,32 @@
+Method 1: The Simple Copy & Paste Method(used for small DB)
+
+## Step 1: Clear the Cloud Database
+
+   1. Open MySQL Workbench and connect to your Aiven Cloud DB.
+   2. Look at the left sidebar under Schemas.
+   3. Right-click on defaultdb and select Drop Schema.... Confirm the deletion. (This wipes out any broken tables or old attempts so you start completely fresh).
+
+## Step 2: Create a Clean Container
+
+   1. Right-click anywhere in the empty whitespace inside that left Schemas sidebar.
+   2. Click Create Schema....
+   3. Type the exact name: defaultdb (all lowercase, no spaces).
+   4. Click Apply at the bottom right, and then click Apply again on the popup confirmation window. Click Finish.
+
+## Step 3: Paste and Run Your Queries
+
+   1. Click the New SQL Tab icon in the top left toolbar (it looks like a blank file page with a small lightning bolt).
+
+   2. On the very first line of this empty screen, type:
+   
+   USE defaultdb;
+   
+   3. Press enter to go to line 2, and paste your entire block of local SQL queries (CREATE TABLE commands, INSERT INTO commands, etc.).
+   4. Click the main Lightning Bolt icon (the first one on the toolbar) to run everything.
+
+## Step 4: Verify the Tables
+
+   1. Go back to the left Schemas sidebar.
+   2. Right-click on your newly created defaultdb and click Refresh All.
+   3. Click the small arrow next to defaultdb, then expand the Tables dropdown.
+

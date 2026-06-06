@@ -1,0 +1,38 @@
+## Step 1: Add the vercel.json File
+In your local project folder, create a new file named exactly vercel.json in the root directory (right next to your package.json). Paste the following code into it:
+
+{
+  "version": 2,
+  "builds": [
+    {
+      "src": "index.js",
+      "use": "@vercel/node"
+    }
+  ],
+  "routes": [
+    {
+      "src": "/(.*)",
+      "dest": "index.js"
+    }
+  ]
+}
+
+(Note: Replace index.js with server.js(main Express entry file).
+
+## Step 2: Push to GitHub
+
+   1. Commit the new vercel.json file.
+   2. Push your updated code to your GitHub repository.
+
+## Step 3: Deploy on Vercel [Available in my notes]
+
+   1. Go to Vercel.com and log in using your GitHub account.
+   2. Click Add New > Project.
+   3. Import your Express API repository.
+   4. Expand the Environment Variables dropdown.
+   5. Add your Aiven MySQL connection keys (e.g., DB_HOST, DB_USER, DB_PASSWORD, DB_NAME, DB_PORT).
+   6. Click Deploy.
+
+Vercel will give you a free, secure production URL (like https://vercel.app) that your frontend can immediately use to make its CRUD requests.
+
+
